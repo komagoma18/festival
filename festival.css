@@ -1,0 +1,383 @@
+body {
+
+    margin: 0;
+
+    background-color: #eee8dc;
+
+    color: #443d35;
+
+    font-family:
+        "MS PGothic",
+        "Meiryo",
+        sans-serif;
+
+    font-size: 14px;
+
+}
+
+
+header {
+
+    background-color: #29251f;
+
+    color: #ffffff;
+
+    border-bottom: 4px solid #9a8053;
+
+}
+
+
+.header-inner {
+
+    width: 900px;
+
+    margin: 0 auto;
+
+    padding: 25px 0;
+
+}
+
+
+.small-title {
+
+    margin: 0;
+
+    color: #cfc2a5;
+
+    font-size: 13px;
+
+}
+
+
+h1 {
+
+    margin: 8px 0 0 0;
+
+    font-size: 38px;
+
+    font-weight: normal;
+
+    letter-spacing: 8px;
+
+}
+
+
+.subtitle {
+
+    margin: 3px 0 0 4px;
+
+    color: #cfc2a5;
+
+    font-size: 13px;
+
+}
+
+
+nav {
+
+    background-color: #5c503e;
+
+    text-align: center;
+
+    padding: 10px;
+
+}
+
+
+nav a {
+
+    display: inline-block;
+
+    margin: 0 15px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+}
+
+
+nav a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+main {
+
+    width: 900px;
+
+    margin: 25px auto;
+
+    background-color: #ffffff;
+
+    border: 1px solid #cfc8bd;
+
+}
+
+
+section {
+
+    padding: 20px 30px;
+
+    border-bottom: 1px solid #ddd7cd;
+
+}
+
+
+.hero {
+
+    padding: 40px 30px;
+
+    background-color: #f1eee7;
+
+}
+
+
+.hero h2 {
+
+    margin-top: 0;
+
+    font-size: 26px;
+
+    font-weight: normal;
+
+}
+
+
+.hero p {
+
+    line-height: 1.9;
+
+}
+
+
+.section-title {
+
+    margin-top: 0;
+
+    padding-bottom: 7px;
+
+    border-bottom: 2px solid #9a8053;
+
+    color: #554936;
+
+    font-size: 20px;
+
+    font-weight: normal;
+
+}
+
+
+p {
+
+    line-height: 1.8;
+
+}
+
+
+.notice ul {
+
+    padding-left: 20px;
+
+    line-height: 2;
+
+}
+
+
+.festival-info {
+
+    background-color: #f4f1eb;
+
+    border: 1px solid #d8d0c3;
+
+    padding: 15px 20px;
+
+}
+
+
+.festival-info p {
+
+    margin: 5px 0;
+
+}
+
+
+.warning {
+
+    background-color: #f8f5ef;
+
+}
+
+
+.warning p {
+
+    margin: 8px 0;
+
+}
+
+
+footer {
+
+    width: 900px;
+
+    margin: 20px auto;
+
+    padding: 15px 0 30px 0;
+
+    color: #777066;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+}
+
+/* 会場案内図 */
+
+.map {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 400px;
+
+    margin: 25px 0;
+
+    background-color: #e5dfd2;
+
+    border: 1px solid #c7bfb1;
+
+    overflow: hidden;
+
+}
+
+
+/* 道路 */
+
+.map-road {
+
+    position: absolute;
+
+    background-color: #ffffff;
+
+}
+
+
+.road-main {
+
+    width: 100%;
+
+    height: 35px;
+
+    top: 190px;
+
+    left: 0;
+
+}
+
+
+.road-side {
+
+    width: 35px;
+
+    height: 100%;
+
+    left: 430px;
+
+    top: 0;
+
+}
+
+
+/* 場所 */
+
+.map-place {
+
+    position: absolute;
+
+    padding: 8px 12px;
+
+    border: 1px solid #777066;
+
+    background-color: #ffffff;
+
+    font-size: 13px;
+
+    text-align: center;
+
+}
+
+
+.central-square {
+
+    left: 80px;
+
+    top: 150px;
+
+    width: 130px;
+
+}
+
+
+.station {
+
+    left: 20px;
+
+    top: 245px;
+
+    width: 100px;
+
+}
+
+
+.mountain {
+
+    right: 20px;
+
+    top: 20px;
+
+    width: 180px;
+
+    height: 300px;
+
+    padding-top: 20px;
+
+    background-color: #d8d2c5;
+
+}
+
+
+.moon-slope {
+
+    right: 210px;
+
+    top: 115px;
+
+    width: 100px;
+
+}
+
+
+.waiting-stone {
+
+    right: 100px;
+
+    top: 250px;
+
+    width: 100px;
+
+}
+
+
+.map-caption {
+
+    color: #777066;
+
+    font-size: 11px;
+
+}
